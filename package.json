@@ -1,0 +1,14 @@
+{
+  "name": "battplanner",
+  "version": "1.0.0",
+  "description": "Calculateur d'autonomie et de parc de batteries pour tournage photo et vidéo",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "test": "node --test",
+    "calc": "node cli/calc.js",
+    "build:single": "node scripts/build-single.js"
+  },
+  "engines": { "node": ">=18" }
+}

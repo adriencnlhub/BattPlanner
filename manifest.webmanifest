@@ -1,0 +1,14 @@
+{
+  "name": "BattPlanner — batteries de tournage",
+  "short_name": "BattPlanner",
+  "description": "Nombre de batteries à emporter sur un tournage photo / vidéo",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#121418",
+  "theme_color": "#16181d",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

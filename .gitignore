@@ -1,0 +1,13 @@
+# Dépendances / build
+node_modules/
+dist/
+
+# Système / éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
